@@ -1,6 +1,6 @@
 module www.velocidex.com/golang/vtypes
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/Velocidex/ordereddict v0.0.0-20261126150131-14d40b7b2eba
@@ -17,7 +17,7 @@ require (
 	github.com/alecthomas/repr v0.3.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
